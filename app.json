@@ -1,0 +1,28 @@
+{
+  "expo": {
+    "name": "NutriTracker",
+    "slug": "nutritracker",
+    "version": "1.0.0",
+    "orientation": "portrait",
+    "icon": "./assets/icon.png",
+    "splash": {
+      "image": "./assets/splash.png",
+      "resizeMode": "contain",
+      "backgroundColor": "#f4fff8"
+    },
+    "assetBundlePatterns": [
+      "**/*"
+    ],
+    "ios": {
+      "supportsTablet": true
+    },
+    "android": {
+      "adaptiveIcon": {
+        "foregroundImage": "./assets/adaptive-icon.png",
+        "backgroundColor": "#0f9d58"
+      }
+    },
+    "scheme": "nutritracker",
+    "userInterfaceStyle": "light"
+  }
+}
